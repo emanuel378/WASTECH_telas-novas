@@ -1,11 +1,10 @@
 import React from 'react';
-import EtoCalc from './pages/ETo'
-
+import RoutesApp from './routes'; // Importe o RoutesApp
 
 function App() {
   return (
     <div className="App">
-        <EtoCalc/>
+      <RoutesApp/> {/* Use o RoutesApp em vez dos componentes diretamente */}
     </div>
   );
 }
